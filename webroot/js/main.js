@@ -3,11 +3,13 @@
 import { setupTooltips, setupCopyButtons } from './utils.js';
 import { Calculator } from './calculator.js';
 import { FATFilesystem } from './filesystems/fat.js';
+import { NTFSFilesystem } from './filesystems/ntfs.js';
 
 class FilesystemCalculator {
     constructor() {
         this.filesystems = [
-            new FATFilesystem()
+            new FATFilesystem(),
+            new NTFSFilesystem()
         ];
         this.calculator = new Calculator();
         this.activeTab = null;
