@@ -76,20 +76,12 @@ class FilesystemCalculator {
 
     setupCalculator() {
         this.calculator.setupEventListeners();
-        
-        // Make calculator functions globally available for onclick handlers
-        window.calcInput = (digit) => this.calculator.input(digit);
-        window.calcOperation = (operation) => this.calculator.operation(operation);
-        window.calcEquals = () => this.calculator.equals();
-        window.calcClear = () => this.calculator.clear();
-        window.calcBackspace = () => this.calculator.backspace();
     }
 
     setupUtilities() {
         setupTooltips();
         setupCopyButtons();
         
-        // Make copyToClipboard globally available for onclick handlers
         window.copyToClipboard = (elementId) => {
             import('./utils.js').then(module => {
                 module.copyToClipboard(elementId);
