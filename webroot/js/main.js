@@ -2,13 +2,14 @@
 
 import { setupTooltips, setupCopyButtons } from './utils.js';
 import { Calculator } from './calculator.js';
-import { FATFilesystem } from './filesystems/fat.js';
+import { FAT12_16Filesystem, FAT32Filesystem } from './filesystems/fat.js';
 import { NTFSFilesystem } from './filesystems/ntfs.js';
 
 class FilesystemCalculator {
     constructor() {
         this.filesystems = [
-            new FATFilesystem(),
+            new FAT12_16Filesystem(),
+            new FAT32Filesystem(),
             new NTFSFilesystem()
         ];
         this.calculator = new Calculator();
