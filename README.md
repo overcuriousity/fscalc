@@ -41,4 +41,3 @@ Alternativ kann jeder andere statische Server (z. B. `live-server`, `http-server
 - Öffne die Startseite und wähle das gewünschte Dateisystem bzw. die Berechnungsoption.
 - Gib die Ausgangsadresse/den Sektor und die benötigten Parameter ein.
 - Die berechneten Hex-Offsets werden sofort berechnet und lassen sich kopieren oder lokal weiterverarbeiten.
-
