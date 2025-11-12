@@ -5,6 +5,7 @@ import { Calculator } from './calculator.js';
 import { FAT12_16Filesystem, FAT32Filesystem } from './filesystems/fat.js';
 import { NTFSFilesystem } from './filesystems/ntfs.js';
 import { ExFATFilesystem } from './filesystems/exfat.js';
+import { initializeUXEnhancements } from './ux-enhancements.js';
 
 class FilesystemCalculator {
     constructor() {
@@ -86,6 +87,9 @@ class FilesystemCalculator {
     setupUtilities() {
         setupTooltips();
         setupCopyButtons();
+        
+        // Initialize UX enhancements
+        initializeUXEnhancements();
         
         window.copyToClipboard = (elementId) => {
             import('./utils.js').then(module => {
