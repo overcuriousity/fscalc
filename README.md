@@ -4,8 +4,13 @@ fscalc ist eine einfache, statische Weboberfläche zur Berechnung von Hex-Offset
 ## Hauptfunktionen
 
 - Interaktive Berechnung von Hex-Offsets für verschiedene Dateisysteme
+  - **FAT12/16**: Klassische FAT-Dateisysteme mit festem Root-Directory
+  - **FAT32**: Erweiterte FAT-Version mit flexiblem Root-Directory
+  - **NTFS**: Windows New Technology File System
+  - **exFAT**: Extensible FAT mit Zeitstempel-Konverter
 - Übersichtliche Anzeige und Export von berechneten Werten
 - Integrierte Hilfswerkzeuge und Utilities (z.B. eingebettete CyberChef-Instanz)
+- Hex-Rechner für schnelle Berechnungen
 
 ## Voraussetzungen
 
@@ -41,3 +46,22 @@ Alternativ kann jeder andere statische Server (z. B. `live-server`, `http-server
 - Öffne die Startseite und wähle das gewünschte Dateisystem bzw. die Berechnungsoption.
 - Gib die Ausgangsadresse/den Sektor und die benötigten Parameter ein.
 - Die berechneten Hex-Offsets werden sofort berechnet und lassen sich kopieren oder lokal weiterverarbeiten.
+
+### exFAT-Spezifika
+
+Der exFAT-Tab enthält zusätzlich einen **Zeitstempel-Konverter**, der die komplexen exFAT-Zeitstempel dekodiert:
+- Zeitstempel-Wert (4 Bytes) aus Datei-Einträgen
+- Millisekunden-Feld (1 Byte)
+- Zeitzone-Feld (1 Byte) mit UTC/Lokal-Kennzeichnung
+
+Detaillierte Anleitung: Siehe `exFAT_ANLEITUNG.md`
+
+## Dateisystem-Referenzen
+
+- **FAT12/16/32**: Dokumentation in CheatSheet.md
+- **NTFS**: Interne NTFS-Strukturen und MFT-Berechnungen
+- **exFAT**: Vollständige Anleitung in `exFAT_ANLEITUNG.md` und Praktikumsdokument `Praktikum 0x05 exFAT (kommentiert).pdf`
+
+## Lizenz
+
+BSD-3-Clause (siehe LICENSE)
